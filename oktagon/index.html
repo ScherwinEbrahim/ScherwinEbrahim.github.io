@@ -314,14 +314,20 @@ const ICON = {
   live:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><circle cx="14" cy="14" r="4"/><path d="M7.5 7.5a9 9 0 0 0 0 13M20.5 7.5a9 9 0 0 1 0 13M4 4a14 14 0 0 0 0 20M24 4a14 14 0 0 1 0 20"/></svg>',
   story:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="M4 6h20v13H12l-6 5v-5H4z"/></svg>',
   data:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M3 22 10 14l5 4 10-12"/><path d="M19 6h6v6"/></svg>',
-  tools:'<svg viewBox="0 0 28 28" fill="currentColor"><rect x="3" y="3" width="9.5" height="9.5" rx="2"/><rect x="15.5" y="3" width="9.5" height="9.5" rx="2"/><rect x="3" y="15.5" width="9.5" height="9.5" rx="2"/><rect x="15.5" y="15.5" width="9.5" height="9.5" rx="2"/></svg>'
+  tools:'<svg viewBox="0 0 28 28" fill="currentColor"><rect x="3" y="3" width="9.5" height="9.5" rx="2"/><rect x="15.5" y="3" width="9.5" height="9.5" rx="2"/><rect x="3" y="15.5" width="9.5" height="9.5" rx="2"/><rect x="15.5" y="15.5" width="9.5" height="9.5" rx="2"/></svg>',
+  team:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><circle cx="10" cy="10" r="4"/><circle cx="20" cy="11" r="3"/><path d="M3 23c0-4 3-7 7-7s7 3 7 7M17 17c4 0 8 2 8 6"/></svg>',
+  lang:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><circle cx="14" cy="14" r="10.5"/><path d="M3.5 14h21M14 3.5c3 3 4.5 6.5 4.5 10.5S17 21.5 14 24.5M14 3.5c-3 3-4.5 6.5-4.5 10.5s1.5 7.5 4.5 10.5"/></svg>',
+  sport:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="M8 7h9a4 4 0 0 1 4 4v7a5 5 0 0 1-5 5h-5a5 5 0 0 1-5-5v-9a2 2 0 0 1 2-2z"/><path d="M6 13h11M11 7v6"/></svg>'
 };
 const pillars = [
-  {id:'press',name:'Pressearbeit',st:['auto1','amzell'],skills:['PR & Media Relations','Netzwerk in der Fachpresse','Pitches für unterschiedliche Ressorts','Texte auf Deutsch & Englisch','Abstimmung mit Marketing & Social Media']},
-  {id:'live',name:'Live-Events',st:['cinnamon','auto1','amzell'],skills:['Planung & Koordination von Events','Messeauftritte','Teamleitung vor Ort (bis 15 Leute)','Abläufe unter Zeitdruck','Wochenend- & Reisebereitschaft']},
-  {id:'story',name:'Storytelling & Social',st:['misan','auto1'],skills:['Aufbau einer Personal Brand','Geschichten für Sport, Wirtschaft & Lifestyle','Instagram, YouTube, Spotify','LinkedIn','Video-Schnitt mit CapCut']},
-  {id:'data',name:'Monitoring & Reporting',st:['auto1','amzell','misan','kpmg'],skills:['Medienbeobachtung (Talkwalker, Factiva)','Reichweite & Wirkung auswerten','Monatsreports','Google Analytics','Excel (Pivot-Tabellen)']},
-  {id:'tools',name:'Tools',st:['auto1','amzell','misan'],skills:['Meta Business Suite','YouTube Studio','Canva','Asana','Jira','Confluence','MS Office']}
+  {id:'press',name:'Pressearbeit',st:['auto1','amzell'],skills:['PR & Media Relations','Medienarbeit im DACH-Raum','Netzwerk in Fach- und Wirtschaftspresse','Pitches mit eigenem Winkel je Ressort','Geschichten für Sport, Wirtschaft & Lifestyle','Komplexe Themen einfach erklären','Texte auf Deutsch auf Muttersprachniveau']},
+  {id:'live',name:'Live-Events',st:['cinnamon','auto1','amzell'],skills:['Planung & Koordination von Events','Messeauftritte','Branchen-Event mit initiiert','Teamleitung vor Ort (bis 15 Leute)','Ablauf & Gäste am Veranstaltungstag','Kurzfristige Planänderungen','Wochenend- & Reisebereitschaft']},
+  {id:'story',name:'Storytelling & Digital',st:['misan','auto1'],skills:['Aufbau einer Personal Brand','Kampagnen zu Releases & Musikvideos','Instagram','YouTube','Spotify','LinkedIn','Inhalte je Kanal anpassen','Video-Schnitt mit CapCut']},
+  {id:'data',name:'Monitoring & Reporting',st:['auto1','amzell','misan','kpmg'],skills:['Medienbeobachtung (Talkwalker, Factiva)','Reichweite & Wirkung auswerten','Monatsreports','Ergebnispräsentationen','Instagram Insights','YouTube Studio','Spotify for Artists','Google Analytics','Excel (Pivot-Tabellen)']},
+  {id:'team',name:'Zusammenarbeit',st:['auto1','amzell','misan','cinnamon'],skills:['Abstimmung mit Marketing & Social Media','Internationale Projektteams auf Englisch','Steuerung von Agenturen & Dienstleistern','Budgetverantwortung (500.000 €+)','Eigenständige, strukturierte Arbeitsweise','Kommunikation mit dem C-Level']},
+  {id:'lang',name:'Sprachen',st:[],skills:['Deutsch (Muttersprache)','Farsi (Muttersprache)','Englisch (C1, fließend)']},
+  {id:'sport',name:'Sport',st:[],skills:['Trainiere selbst Kampfsport','Verfolge MMA & OKTAGON','Fußball, seit ich denken kann']},
+  {id:'tools',name:'Tools',st:['auto1','amzell','misan'],skills:['Talkwalker','Factiva','Meta Business Suite & Ads Manager','Canva','Figma','Photoshop','CapCut','Asana','Jira','Confluence','MS Office']}
 ];
 const plan = [
   ["Sport-, Digital- und Publikumsmedien in Deutschland sortieren: wer welches Ressort betreut und welche Formate dort laufen, bis hin zu Podcasts und YouTube.",
@@ -379,8 +385,9 @@ pillars.forEach(p=>{
     if(active){chips.innerHTML=p.skills.map(s=>`<li>${s}</li>`).join('');chips.hidden=false;hint.hidden=true;}
     else{chips.hidden=true;hint.hidden=false;}
     board.querySelectorAll('.row').forEach(t=>{
-      t.classList.toggle('lit', !!active && p.st.includes(t.dataset.id));
-      t.classList.toggle('dim', !!active && !p.st.includes(t.dataset.id));
+      const use=!!active && p.st.length>0;
+      t.classList.toggle('lit', use && p.st.includes(t.dataset.id));
+      t.classList.toggle('dim', use && !p.st.includes(t.dataset.id));
     });
   };
   pEl.appendChild(b);
