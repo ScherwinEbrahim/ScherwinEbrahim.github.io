@@ -118,7 +118,8 @@ section + section{border-top:1px solid var(--rule)}
 .stat .lbl{font-size:14px;color:var(--soft);margin-top:6px}
 .stat.big{grid-column:1/-1}
 .stat.big .num{font-size:clamp(56px,8vw,88px);color:var(--cobalt)}
-.from{font-size:.5em;color:var(--soft);font-weight:800;margin-right:8px}
+.from{display:block;font-size:.42em;color:var(--soft);font-weight:800;margin:0 0 4px;line-height:1.1}
+.num [data-to]{display:inline-block;font-variant-numeric:tabular-nums;text-align:left}
 .replay{margin-top:16px;background:none;border:0;color:var(--cobalt);font-weight:600;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px;font-size:16px}
 .video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block}
 .video img{width:100%;height:100%;object-fit:cover;opacity:.85;display:block}
@@ -224,13 +225,11 @@ footer{font-size:13px;color:var(--soft);padding-bottom:40px}
   <div class="misan">
     <div>
       <h2 id="misanTitle">Eine Personal Brand von null</h2>
-      <p class="lede" style="margin-top:18px">Mit einem aufstrebenden Künstler habe ich bei null angefangen. Ich habe seine Personal Brand auf Instagram aufgebaut und die Kampagnen zu Songs und Musikvideos gesteuert.</p>
+      <p class="lede" style="margin-top:18px">Mit einem aufstrebenden Künstler habe ich bei null angefangen, mit 8.000&nbsp;€ Gesamtbudget. Ich habe seine Personal Brand auf Instagram aufgebaut und die Kampagnen zu Songs und Musikvideos gesteuert.</p>
       <div class="stats" id="stats">
         <div class="stat big"><div class="num"><span class="from">200 auf</span><span data-to="22000" data-from="200">22.000</span></div><div class="lbl">Instagram-Follower</div></div>
-        <div class="stat"><div class="num"><span data-to="1.5" data-suffix=" Mio.+" data-dec="1">1,5 Mio.+</span></div><div class="lbl">Streams</div></div>
+        <div class="stat"><div class="num"><span class="from">über</span><span data-to="1.5" data-suffix=" Mio." data-dec="1">1,5 Mio.</span></div><div class="lbl">Streams</div></div>
         <div class="stat"><div class="num"><span class="from">knapp</span><span data-to="600000">600.000</span></div><div class="lbl">Videoaufrufe</div></div>
-        <div class="stat"><div class="num"><span data-to="8000" data-suffix=" €">8.000 €</span></div><div class="lbl">Gesamtbudget</div></div>
-        <div class="stat"><div class="num">2+</div><div class="lbl">Jahre, Jan 2018 bis Mär 2020</div></div>
       </div>
       <button class="replay" id="replay" type="button">Zählung wiederholen</button>
     </div>
@@ -396,7 +395,11 @@ arrange(); toggle('auto1',true);
 
 /* count-up */
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fmt0(el){const d=+el.dataset.dec||0,v=+el.dataset.to;return (el.dataset.prefix||'')+(d?v.toFixed(d).replace('.',','):Math.round(v).toLocaleString('de-DE'))+(el.dataset.suffix||'');}
 const nums=[...document.querySelectorAll('[data-to]')];
+function lockWidths(){nums.forEach(el=>{const t=el.textContent;el.style.minWidth='';el.textContent=fmt0(el);el.style.minWidth=Math.ceil(el.getBoundingClientRect().width)+'px';el.textContent=t;});}
+lockWidths();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(lockWidths);
 const fmt=(el,v)=>{const d=+el.dataset.dec||0;return (el.dataset.prefix||'')+(d?v.toFixed(d).replace('.',','):Math.round(v).toLocaleString('de-DE'))+(el.dataset.suffix||'');};
 function count(){
   if(reduce) return;
