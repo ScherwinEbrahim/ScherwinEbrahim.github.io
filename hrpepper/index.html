@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scherwin Ebrahim · Senior Marketing Manager · HRpepper</title>
-<meta name="description" content="Bewerbung von Scherwin Ebrahim als Senior Marketing Manager (m/w/d) bei HRpepper, Berlin.">
+<meta name="description" content="Bewerbung von Scherwin Ebrahim als Senior Marketing Manager bei HRpepper, Berlin.">
 <meta name="robots" content="noindex">
 <style>
 :root{
@@ -58,13 +58,23 @@ details.st[open] .chev{transform:rotate(90deg)}
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chip{font-size:13.5px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px 10px}
-.misan{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:center}
-.video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#111}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#bbb;font-size:14px;text-align:center;padding:20px}
-.stats{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0}
-.stats div strong{display:block;font-size:22px;color:var(--pepper)}
-.stats div span{font-size:13px;color:var(--muted)}
+.misan{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.mstats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:24px}
+.mstat{background:var(--card);padding:20px}
+.mstat .num{font-weight:800;font-size:clamp(28px,3.6vw,42px);line-height:1;white-space:nowrap;letter-spacing:-.01em}
+.mstat .lbl{font-size:14px;color:var(--muted);margin-top:6px}
+.mstat.big{grid-column:1/-1}
+.mstat.big .num{font-size:clamp(48px,7vw,76px);color:var(--pepper)}
+.from{display:block;font-size:.42em;color:var(--muted);font-weight:800;margin:0 0 4px;line-height:1.1}
+.num [data-to]{display:inline-block;font-variant-numeric:tabular-nums;text-align:left}
+.replay{margin-top:14px;background:none;border:0;color:var(--pepper);font-weight:600;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px;font-size:15px;font-family:inherit}
+.video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;display:block;text-decoration:none;color:#fff;background:var(--pepper)}
+.poster-in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
+.play span{width:76px;height:76px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.3);transition:transform .2s}
+.play svg{margin-left:5px}
+.video:hover .play span{transform:scale(1.06)}
+.poster-t{font-weight:700;font-size:22px}
+.caption{font-size:14px;color:var(--muted);margin-top:10px}
 .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:ph}
 .phase{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;position:relative}
 .phase .m{font-size:13px;font-weight:600;color:var(--pepper);text-transform:uppercase;letter-spacing:.04em}
@@ -77,22 +87,7 @@ details.st[open] .chev{transform:rotate(90deg)}
 .contact a{color:#fff}
 .contact .btn.primary{background:#fff;color:var(--ink)}
 footer{color:var(--muted);font-size:13px;text-align:center;padding:30px 0 40px}
-details.job{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
-details.job summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:14px;align-items:center}
-details.job summary::-webkit-details-marker{display:none}
-.num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--pepper-soft);color:var(--pepper);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
-details.job summary b{flex:1;font-size:16px}
-details.job summary .chev{color:var(--muted);transition:transform .2s}
-details.job[open] summary .chev{transform:rotate(90deg)}
-.jobgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:0 18px 18px}
-.jobgrid div{background:var(--bg);border-radius:10px;padding:14px}
-.jobgrid h4{margin:0 0 6px;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
-.jobgrid div.me h4{color:var(--pepper)}
-.jobgrid p{margin:0;font-size:14.5px}
-.awards{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.awards span{font-size:13px;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 11px}
 @media (max-width:760px){
-  .jobgrid{grid-template-columns:1fr}
   .highlights{grid-template-columns:repeat(2,1fr)}
   .cards,.plan,.skills,.misan{grid-template-columns:1fr}
   details.st summary{grid-template-columns:1fr auto}
@@ -117,7 +112,7 @@ details.job[open] summary .chev{transform:rotate(90deg)}
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <span class="eyebrow">Bewerbung · Senior Marketing Manager (m/w/d)</span>
+  <span class="eyebrow">Bewerbung · Senior Marketing Manager</span>
   <h1>Marketing für eine Beratung, deren Marke in jedem Projekt entsteht.</h1>
   <p class="lead">Ich habe selbst beraten, Kommunikation zwischen Business Units und Agenturen koordiniert und eine Marke mit kleinem Budget groß gemacht. Diese Seite zeigt, was ich davon zu HRpepper mitbringe.</p>
   <div class="highlights">
@@ -182,15 +177,24 @@ details.job[open] summary .chev{transform:rotate(90deg)}
 
 <section id="misan"><div class="wrap">
   <div class="misan">
-    <div class="video" id="video"></div>
     <div>
-      <h2>Misan: eine Marke mit 8.000&nbsp;€</h2>
-      <p>Für einen aufstrebenden Musikkünstler habe ich Markenidentität und Positionierung aufgebaut und die Kampagnen auf Social Media, YouTube und Streaming gesteuert. Die Musik kam von ihm, alles drumherum lag bei mir.</p>
-      <div class="stats">
-        <div><strong>1,5&nbsp;Mio.</strong><span>Streams</span></div>
-        <div><strong>knapp 600.000</strong><span>Videoaufrufe</span></div>
-        <div><strong>22.000</strong><span>Instagram-Follower, von 200</span></div>
+      <h2>Eine Marke von null</h2>
+      <p style="margin:14px 0 0">Mit einem aufstrebenden Künstler habe ich bei null angefangen, mit 8.000&nbsp;€ für das gesamte Projekt. Aufgebaut habe ich seine Personal Brand auf Instagram und die Kampagnen zu Songs und Musikvideos gesteuert.</p>
+      <div class="mstats" id="stats">
+        <div class="mstat big"><div class="num"><span class="from">200 auf</span><span data-to="22000" data-from="200">22.000</span></div><div class="lbl">Instagram-Follower</div></div>
+        <div class="mstat"><div class="num"><span class="from">über</span><span data-to="1.5" data-suffix=" Mio." data-dec="1">1,5 Mio.</span></div><div class="lbl">Streams</div></div>
+        <div class="mstat"><div class="num"><span class="from">knapp</span><span data-to="600000">600.000</span></div><div class="lbl">Videoaufrufe</div></div>
       </div>
+      <button class="replay" id="replay" type="button">Zählung wiederholen</button>
+    </div>
+    <div>
+      <a class="video" href="https://youtu.be/c_2m3MOazGA" target="_blank" rel="noopener">
+        <span class="poster-in">
+          <span class="play"><span><svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true"><path d="M0 0 L26 15 L0 30 Z" fill="#c8372d"/></svg></span></span>
+          <span class="poster-t">Video auf YouTube ansehen</span>
+        </span>
+      </a>
+      <p class="caption">Marke, kreatives Konzept und Koordination des Drehs.</p>
     </div>
   </div>
 </div></section>
@@ -243,8 +247,6 @@ details.job[open] summary .chev{transform:rotate(90deg)}
 <footer>© 2026 Scherwin Ebrahim</footer>
 
 <script>
-// YouTube-Video: hier dieselbe Video-ID eintragen wie auf deinen anderen Bewerbungsseiten
-const VIDEO_ID = "";
 
 const stations = {
   auto1:{title:"Senior PR & Communications Manager – B2B DACH",org:"AUTO1 Group, Berlin",dates:"Jan 2026 – heute",tag:"Budget, Agenturen, Messen",
@@ -283,10 +285,25 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
   b.classList.add("on"); render(b.dataset.order);
 }));
 render("role");
-const v = document.getElementById("video");
-v.innerHTML = VIDEO_ID
-  ? `<iframe src="https://www.youtube-nocookie.com/embed/${VIDEO_ID}" title="Misan Musikvideo" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
-  : `<div class="ph">Video folgt</div>`;
+
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nums=[...document.querySelectorAll('[data-to]')];
+const fmtN=(el,v)=>{const d=+el.dataset.dec||0;return (d?v.toFixed(d).replace('.',','):Math.round(v).toLocaleString('de-DE'))+(el.dataset.suffix||'');};
+function lockWidths(){nums.forEach(el=>{const t=el.textContent;el.style.minWidth='';el.textContent=fmtN(el,+el.dataset.to);el.style.minWidth=Math.ceil(el.getBoundingClientRect().width)+'px';el.textContent=t;});}
+lockWidths(); if(document.fonts&&document.fonts.ready)document.fonts.ready.then(lockWidths);
+function count(){
+  if(reduce) return;
+  const t0=performance.now(),D=1400;
+  (function f(t){const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);
+    nums.forEach(el=>{const to=+el.dataset.to,from=+(el.dataset.from||0);el.textContent=fmtN(el,from+(to-from)*e);});
+    if(k<1)requestAnimationFrame(f);})(t0);
+}
+let counted=false;
+if('IntersectionObserver' in window){
+  new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting&&!counted){counted=true;count();o.disconnect();}})},{threshold:.4}).observe(document.getElementById('stats'));
+}
+document.getElementById('replay').addEventListener('click',count);
 </script>
 </body>
 </html>
